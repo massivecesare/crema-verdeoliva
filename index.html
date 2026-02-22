@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bubblebee | Eco-Luxury Retreat in Abruzzo</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --text: #1c1c1c;
+      --accent: #7a8f6a;
+      --gold: #cbb892;
+      --muted: #8b8578;
+      --max-width: 1100px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .page {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem 3rem;
+    }
+
+    header {
+      padding: 1.2rem 0 0.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .header-tagline {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+    }
+
+    /* HERO */
+    .hero {
+      padding: 1.5rem 0 2.5rem;
+    }
+
+    .hero-tag {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      margin-bottom: 0.7rem;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.9rem;
+      line-height: 1.2;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero-subtitle {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-cta {
+      display: flex;
+      gap: 0.7rem;
+      margin-bottom: 1.6rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #fff;
+      padding: 0.7rem 1.4rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-outline {
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      padding: 0.7rem 1.4rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .hero-image {
+      border-radius: 1.2rem;
+      overflow: hidden;
+      margin-top: 0.8rem;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+      background: #ddd;
+      min-height: 210px;
+      background-image: url("https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg");
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 2.2rem 0 0;
+    }
+
+    .section-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .section-text {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 1.2rem;
+    }
+
+    .card-image {
+      border-radius: 1rem;
+      overflow: hidden;
+      margin-bottom: 1.2rem;
+      background: #ddd;
+      min-height: 190px;
+      background-size: cover;
+      background-position: center;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .pill {
+      border-radius: 999px;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      padding: 0.35rem 0.8rem;
+      font-size: 0.75rem;
+      color: var(--muted);
+      background-color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* ROOMS GRID */
+    .rooms-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.4rem;
+      margin-top: 0.8rem;
+    }
+
+    .room-card {
+      background: rgba(255, 255, 255, 0.7);
+      border-radius: 1rem;
+      padding: 1rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+    }
+
+    .room-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .room-text {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+    }
+
+    .room-meta {
+      font-size: 0.8rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    /* EXPERIENCES LIST */
+    .experience-list {
+      list-style: none;
+      margin-top: 0.4rem;
+    }
+
+    .experience-list li {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .experience-list li::before {
+      content: "• ";
+      color: var(--accent);
+    }
+
+    /* TERRITORY */
+    .territory-highlight {
+      font-size: 0.95rem;
+      color: var(--text);
+      font-weight: 500;
+      margin-bottom: 0.6rem;
+    }
+
+    .territory-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.7rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* GALLERY */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.5rem;
+      margin-top: 0.8rem;
+    }
+
+    .gallery-item {
+      border-radius: 0.8rem;
+      overflow: hidden;
+      background: #ddd;
+      min-height: 90px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* CONTACT */
+    .contact-box {
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 1rem;
+      padding: 1.2rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      margin-top: 0.8rem;
+    }
+
+    .contact-row {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.8rem;
+    }
+
+    footer {
+      padding-top: 2.5rem;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* DESKTOP */
+    @media (min-width: 768px) {
+      .page {
+        padding: 0 2.5rem 3.5rem;
+      }
+
+      header {
+        padding-top: 1.8rem;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: 1.1fr 1.1fr;
+        gap: 2rem;
+        align-items: center;
+      }
+
+      .hero-title {
+        font-size: 2.4rem;
+      }
+
+      .hero-image {
+        margin-top: 0;
+        min-height: 320px;
+      }
+
+      .rooms-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .territory-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- HEADER -->
+    <header>
+      <div>
+        <div class="logo"><span>Bubble</span>bee</div>
+        <div class="header-tagline">Eco-Resort & Bubble Rooms • Sant'Eusanio del Sangro</div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <main>
+      <section class="hero" id="top">
+        <div>
+          <div class="hero-tag">Eco-Luxury Retreat in Abruzzo</div>
+          <h1 class="hero-title">Tra mare, montagna e natura autentica.</h1>
+          <p class="hero-subtitle">
+            Un rifugio sostenibile su una collina a Sant’Eusanio del Sangro: 4 camere di design,
+            2 Bubble Room immerse nella natura, piscina panoramica ed esperienze di benessere.
+          </p>
+          <div class="hero-cta">
+            <button class="btn-primary">Prenota ora</button>
+            <button class="btn-outline">Scopri le esperienze</button>
+          </div>
+          <div class="pill-row">
+            <span class="pill">Bioedilizia</span>
+            <span class="pill">Impatto ambientale 0</span>
+            <span class="pill">Piscina panoramica</span>
+            <span class="pill">Wellness & Natura</span>
+          </div>
+        </div>
+        <div class="hero-image"></div>
+      </section>
+
+      <!-- LA TENUTA -->
+      <section id="tenuta">
+        <div class="section-label">La Tenuta</div>
+        <h2 class="section-title">Un luogo dove la natura incontra il design</h2>
+        <p class="section-text">
+          Bubblebee nasce su una splendida collina affacciata sulla Maiella, circondata da campi di grano,
+          ulivi e silenzi autentici. La struttura è realizzata in <strong>bioedilizia</strong>, con materiali
+          naturali e un approccio a <strong>impatto ambientale zero</strong>. Ogni spazio è pensato per offrire
+          calma, privacy e un contatto profondo con la natura.
+        </p>
+        <div class="card-image"
+             style="background-image:url('https://images.pexels.com/photos/259588/pexels-photo-259588.jpeg');">
+        </div>
+      </section>
+
+      <!-- CAMERE -->
+      <section id="camere">
+        <div class="section-label">Camere</div>
+        <h2 class="section-title">Camere di design in bioedilizia</h2>
+        <p class="section-text">
+          Le nostre quattro camere combinano eleganza, comfort e materiali naturali. Grandi vetrate portano
+          la luce dentro, mentre i colori caldi e le texture organiche creano un’atmosfera rilassante.
+          Ogni camera offre vista sulle colline e un bagno privato in pietra naturale.
+        </p>
+
+        <div class="rooms-grid">
+          <article class="room-card">
+            <h3 class="room-title">Camera Collina</h3>
+            <p class="room-text">
+              Linee pulite, legno naturale e una grande finestra che incornicia i campi di grano.
+            </p>
+            <div class="room-meta">Vista colline • Letto king • Bagno in pietra</div>
+          </article>
+
+          <article class="room-card">
+            <h3 class="room-title">Camera Maiella</h3>
+            <p class="room-text">
+              Toni neutri, tessuti in lino e una vista aperta verso le montagne.
+            </p>
+            <div class="room-meta">Vista Maiella • Doccia walk-in • Atmosfera soft</div>
+          </article>
+
+          <article class="room-card">
+            <h3 class="room-title">Camera Ulivi</h3>
+            <p class="room-text">
+              Immersa nel verde, con dettagli in pietra e legno che richiamano il territorio.
+            </p>
+            <div class="room-meta">Vista uliveto • Materiali naturali</div>
+          </article>
+
+          <article class="room-card">
+            <h3 class="room-title">Camera Tramonto</h3>
+            <p class="room-text">
+              Perfetta per chi ama i colori caldi della sera e la luce morbida del crepuscolo.
+            </p>
+            <div class="room-meta">Tramonti dorati • Atmosfera romantica</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- BUBBLE ROOMS -->
+      <section id="bubble">
+        <div class="section-label">Bubble Rooms</div>
+        <h2 class="section-title">Dormire sotto le stelle</h2>
+        <p class="section-text">
+          Le nostre due Bubble Room sono un’esperienza unica: trasparenti, immerse nella natura,
+          perfette per chi cerca magia, romanticismo e silenzio. Di notte il cielo diventa parte
+          della stanza, regalando un contatto totale con l’ambiente circostante.
+        </p>
+        <div class="card-image"
+             style="background-image:url('https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg');">
+        </div>
+      </section>
+
+      <!-- PISCINA -->
+      <section id="piscina">
+        <div class="section-label">Piscina</div>
+        <h2 class="section-title">Relax con vista sulla Maiella</h2>
+        <p class="section-text">
+          La piscina panoramica di Bubblebee è un’oasi di tranquillità. Acqua salata, lettini in legno
+          naturale e una vista che abbraccia colline, montagne e tramonti dorati.
+        </p>
+        <div class="card-image"
+             style="background-image:url('https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg');">
+        </div>
+      </section>
+
+      <!-- ESPERIENZE -->
+      <section id="esperienze">
+        <div class="section-label">Esperienze</div>
+        <h2 class="section-title">Benessere e natura, da vivere</h2>
+        <p class="section-text">
+          A Bubblebee ogni esperienza è pensata per rigenerare corpo e mente.
+        </p>
+        <ul class="experience-list">
+          <li>Yoga al tramonto su una pedana in legno tra ulivi e grano.</li>
+          <li>Massaggi in natura e rituali di benessere personalizzati.</li>
+          <li>Bagni sonori e percorsi sensoriali all’aperto.</li>
+          <li>E-bike tra colline, vigneti e borghi medievali.</li>
+          <li>Degustazioni di vini e prodotti locali selezionati.</li>
+          <li>Trekking in Maiella e passeggiate lungo la Costa dei Trabocchi.</li>
+          <li>Esperienze agricole e raccolta di erbe spontanee.</li>
+        </ul>
+        <div class="card-image"
+             style="background-image:url('https://images.pexels.com/photos/2908175/pexels-photo-2908175.jpeg');">
+        </div>
+      </section>
+
+      <!-- TERRITORIO -->
+      <section id="territorio">
+        <div class="section-label">Territorio</div>
+        <h2 class="section-title">Tra mare, montagna e borghi medievali</h2>
+        <p class="territory-highlight">
+          In 30 minuti il mare. In 30 minuti la montagna. Nel mezzo, un mondo autentico.
+        </p>
+        <p class="section-text">
+          Sant’Eusanio del Sangro è un punto perfetto per scoprire l’Abruzzo. In pochi chilometri
+          puoi passare dalle colline dorate ai laghi, dai borghi medievali alle spiagge della
+          Costa dei Trabocchi.
+        </p>
+        <div class="territory-grid">
+          <div><strong>Costa dei Trabocchi</strong><br>Scogliere, trabocchi sul mare e acque cristalline.</div>
+          <div><strong>Parco Nazionale della Maiella</strong><br>Sentieri, eremi e panorami mozzafiato.</div>
+          <div><strong>Lago di Bomba</strong><br>Acqua, natura e silenzio a pochi minuti di auto.</div>
+          <div><strong>Borghi medievali</strong><br>Roccascalegna, Guardiagrele, Casoli e molti altri.</div>
+        </div>
+        <div class="card-image"
+             style="background-image:url('https://images.pexels.com/photos/460680/pexels-photo-460680.jpeg');">
+        </div>
+      </section>
+
+      <!-- GALLERIA -->
+      <section id="galleria">
+        <div class="section-label">Galleria</div>
+        <h2 class="section-title">Bubblebee in immagini</h2>
+        <p class="section-text">
+          Una selezione di scatti che raccontano la magia del luogo, tra natura, architettura e momenti di benessere.
+        </p>
+        <div class="gallery-grid">
+          <div class="gallery-item"
+               style="background-image:url('https://images.pexels.com/photos/325807/pexels-photo-325807.jpeg');"></div>
+          <div class="gallery-item"
+               style="background-image:url('https://images.pexels.com/photos/271639/pexels-photo-271639.jpeg');"></div>
+          <div class="gallery-item"
+               style="background-image:url('https://images.pexels.com/photos/261187/pexels-photo-261187.jpeg');"></div>
+          <div class="gallery-item"
+               style="background-image:url('https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg');"></div>
+        </div>
+      </section>
+
+      <!-- CONTATTI -->
+      <section id="contatti">
+        <div class="section-label">Contatti</div>
+        <h2 class="section-title">Contattaci</h2>
+        <p class="section-text">
+          Siamo qui per aiutarti a vivere un’esperienza indimenticabile a Bubblebee.
+        </p>
+        <div class="contact-box">
+          <div class="contact-row"><strong>Email:</strong> info@bubblebee.it</div>
+          <div class="contact-row"><strong>Telefono / WhatsApp:</strong> +39 333 0000000</div>
+          <div class="contact-row"><strong>Indirizzo:</strong> Sant’Eusanio del Sangro (CH), Abruzzo, Italia</div>
+          <div class="contact-actions">
+            <button class="btn-primary">Scrivici su WhatsApp</button>
+            <button class="btn-outline">Invia una richiesta</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © Bubblebee – Eco-Luxury Retreat a Sant’Eusanio del Sangro • Abruzzo
+    </footer>
+  </div>
+</body>
+</html>
